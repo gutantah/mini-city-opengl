@@ -1,0 +1,62 @@
+# Blender 5.2.3 LTS MTL File: 'master_scene_v2.blend'
+# www.blender.org
+
+newmtl Glass_Train
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Ks 0.200000 0.200000 0.200000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.440000
+illum 9
+map_Kd textures/smoked_glass.png
+
+newmtl Metro_Car_01
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Ks 0.200000 0.200000 0.200000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/metro_car_01.png
+
+newmtl Metro_Car_02
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Ks 0.200000 0.200000 0.200000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/metro_car_02.png
+
+newmtl Metro_Car_03
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Ks 0.200000 0.200000 0.200000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/metro_car_03.png
+
+newmtl Metro_Car_04
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Ks 0.200000 0.200000 0.200000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/metro_car_04.png
+
+newmtl Metro_Car_05
+Ns 62.500000
+Ka 1.000000 1.000000 1.000000
+Ks 0.200000 0.200000 0.200000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/metro_car_05.png

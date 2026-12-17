@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# CLion / JetBrains
+.idea/
+
+# CMake build directories
+cmake-build-debug/
+cmake-build-release/
+build/
